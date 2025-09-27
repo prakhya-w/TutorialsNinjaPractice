@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TutotialsNinjaTest" thread-count="5" parallel="tests">
+    <test preserve-order="true" name="ChromeTest">
+        <parameter name="browser" value="Chrome"></parameter>
+        <classes>
+            <class name="testBase.AccountRegistrationTest">
+                <methods>
+                    <include name="VerifySuccessfulAccountRegistration"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test preserve-order="true" name="EdgeTest">
+        <parameter name="browser" value="Edge"></parameter>
+        <classes>
+            <class name="testBase.AccountRegistrationTest">
+                <methods>
+                    <include name="VerifySuccessfulAccountRegistration"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
